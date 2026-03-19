@@ -17,5 +17,10 @@ int main()
     std::cout << "Введите два целых числа";
     std::cin >> a;
     std::cin >> b;
-    
+    int (*operation)(int, int) = sum;
+    int result = operation(a, b);
+    std::cout << "Сложение = " << result << std::endl;
+    int (*operation2)(int, int) = sub;
+    int result2 = operation2(a, b);
+    std::cout << "Вычитание = " << result2 << std::endl;
 }
