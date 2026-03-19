@@ -1,9 +1,13 @@
 ﻿#include <iostream>
 
-void add(int* a, int* b)
+int sum(int a, int b)
 {
-    *a + *b;
-    *a-*b;
+    return { a + b };
+}
+
+int sub(int a, int b)
+{
+    return {a - b};
 }
 
 int main()
@@ -14,5 +18,4 @@ int main()
     std::cin >> a;
     std::cin >> b;
     
-
 }
