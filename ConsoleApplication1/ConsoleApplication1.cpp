@@ -2,8 +2,8 @@
 
 void add(int* a, int* b)
 {
-    (*a)++;
-    (*b)++;
+    *a + *b;
+    *a-*b;
 }
 
 int main()
@@ -13,8 +13,6 @@ int main()
     std::cout << "Введите два целых числа";
     std::cin >> a;
     std::cin >> b;
+    
 
-    add(&a, &b);
-
-    std::cout << a << " " << b;
 }
