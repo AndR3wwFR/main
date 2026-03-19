@@ -1,1 +1,9 @@
-Hello Git
+.vs/ 
+Debug/ 
+Release/ 
+x64/ 
+x86/ 
+*.obj 
+*.exe 
+*.pdb 
+*.log
