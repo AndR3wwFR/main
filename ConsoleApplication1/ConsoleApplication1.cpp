@@ -14,7 +14,7 @@ int main()
     std::cin >> a;
     std::cin >> b;
 
-    add (&a, &b);
-    
+    add(&a, &b);
+
     std::cout << a << " " << b;
 }
