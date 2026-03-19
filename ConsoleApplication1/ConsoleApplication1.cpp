@@ -2,7 +2,7 @@
 
 void add(int* a, int* b)
 {
-    (*a)++;
+    (*a)--;
     (*b)++;
 }
 
@@ -17,4 +17,5 @@ int main()
     add(&a, &b);
 
     std::cout << a << " " << b;
+
 }
